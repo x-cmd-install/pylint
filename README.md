@@ -14,12 +14,12 @@ x install pylint
 
 ## Code insight
 
-Total: **123,897** lines of code across **3008** files in the top 5 languages.
+Total: **123,965** lines of code across **3008** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 101,754 | 8,283 | 26,004 | 2534 |
-| ReStructuredText | 18,878 | 0 | 10,112 | 335 |
+| Python | 101,808 | 8,285 | 26,014 | 2534 |
+| ReStructuredText | 18,892 | 0 | 10,119 | 335 |
 | Json | 2,018 | 0 | 0 | 109 |
 | Toml | 568 | 430 | 54 | 29 |
 | Svg | 263 | 2 | 2 | 1 |
@@ -41,41 +41,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v4.1.4` (2026-11-14)
-- **Last commit**: 2026-11-27
+- **Latest**: `v4.1.5` (2026-11-29)
+- **Last commit**: 2026-11-29
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 5,749 · **Forks**: 1,471 · **Open issues**: 6,080 · **Contributors**: 651
+- **Stars**: 5,749 · **Forks**: 1,475 · **Open issues**: 6,081 · **Contributors**: 651
 
 ## Totals (cumulative)
 
-- **Releases**: 121 · **Merged PRs**: 4921 · **Open PRs**: 211 · **Closed issues**: 5213 · **Open issues**: 867 · **Commits**: 10559
+- **Releases**: 122 · **Merged PRs**: 4924 · **Open PRs**: 213 · **Closed issues**: 5213 · **Open issues**: 868 · **Commits**: 10566
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 31 | 69 | 3 | 7 | 77 |
-| last60d | 2026-09-30 | 3 | 147 | 143 | 22 | 28 | 246 |
-| 90d | 2026-08-31 | 7 | 223 | 164 | 39 | 30 | 438 |
-| last180d | 2026-06-02 | 10 | 388 | 183 | 83 | 37 | 646 |
-| 360d | 2025-12-04 | 11 | 565 | 192 | 151 | 51 | 916 |
-| last720d | 2024-12-09 | 24 | 945 | 202 | 311 | 107 | 1127 |
+| 30d | 2026-10-31 | 2 | 33 | 70 | 3 | 7 | 84 |
+| last60d | 2026-10-01 | 4 | 148 | 145 | 20 | 28 | 253 |
+| 90d | 2026-09-01 | 8 | 226 | 167 | 39 | 31 | 445 |
+| last180d | 2026-06-03 | 11 | 389 | 185 | 83 | 38 | 653 |
+| 360d | 2025-12-05 | 12 | 568 | 194 | 151 | 52 | 923 |
+| last720d | 2024-12-10 | 25 | 948 | 204 | 311 | 108 | 1134 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [pylint-4.1.4-py3-none-any.whl](https://github.com/pylint-dev/pylint/releases/download/v4.1.4/pylint-4.1.4-py3-none-any.whl) | 577.9 KiB | `other` |
-| [pylint-4.1.4-py3-none-any.whl.sigstore.json](https://github.com/pylint-dev/pylint/releases/download/v4.1.4/pylint-4.1.4-py3-none-any.whl.sigstore.json) | 10.6 KiB | `other` |
-| [pylint-4.1.4.tar.gz](https://github.com/pylint-dev/pylint/releases/download/v4.1.4/pylint-4.1.4.tar.gz) | 1.7 MiB | `native/unknown` |
-| [pylint-4.1.4.tar.gz.sigstore.json](https://github.com/pylint-dev/pylint/releases/download/v4.1.4/pylint-4.1.4.tar.gz.sigstore.json) | 10.6 KiB | `other` |
-| [v4.1.4.tar.gz](https://github.com/pylint-dev/pylint/releases/download/v4.1.4/v4.1.4.tar.gz) | 1.6 MiB | `native/unknown` |
-| [v4.1.4.tar.gz.sigstore.json](https://github.com/pylint-dev/pylint/releases/download/v4.1.4/v4.1.4.tar.gz.sigstore.json) | 10.6 KiB | `other` |
-| [v4.1.4.zip](https://github.com/pylint-dev/pylint/releases/download/v4.1.4/v4.1.4.zip) | 3.1 MiB | `other` |
-| [v4.1.4.zip.sigstore.json](https://github.com/pylint-dev/pylint/releases/download/v4.1.4/v4.1.4.zip.sigstore.json) | 10.6 KiB | `other` |
+| [pylint-4.1.5-py3-none-any.whl](https://github.com/pylint-dev/pylint/releases/download/v4.1.5/pylint-4.1.5-py3-none-any.whl) | 578.0 KiB | `other` |
+| [pylint-4.1.5-py3-none-any.whl.sigstore.json](https://github.com/pylint-dev/pylint/releases/download/v4.1.5/pylint-4.1.5-py3-none-any.whl.sigstore.json) | 10.6 KiB | `other` |
+| [pylint-4.1.5.tar.gz](https://github.com/pylint-dev/pylint/releases/download/v4.1.5/pylint-4.1.5.tar.gz) | 1.7 MiB | `native/unknown` |
+| [pylint-4.1.5.tar.gz.sigstore.json](https://github.com/pylint-dev/pylint/releases/download/v4.1.5/pylint-4.1.5.tar.gz.sigstore.json) | 10.5 KiB | `other` |
+| [v4.1.5.tar.gz](https://github.com/pylint-dev/pylint/releases/download/v4.1.5/v4.1.5.tar.gz) | 1.6 MiB | `native/unknown` |
+| [v4.1.5.tar.gz.sigstore.json](https://github.com/pylint-dev/pylint/releases/download/v4.1.5/v4.1.5.tar.gz.sigstore.json) | 10.5 KiB | `other` |
+| [v4.1.5.zip](https://github.com/pylint-dev/pylint/releases/download/v4.1.5/v4.1.5.zip) | 3.1 MiB | `other` |
+| [v4.1.5.zip.sigstore.json](https://github.com/pylint-dev/pylint/releases/download/v4.1.5/v4.1.5.zip.sigstore.json) | 10.5 KiB | `other` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for pylint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:17:44Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:13:37Z._
