@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 591827,
       "digest": "sha256:37de19e5e6c853c832ca6e7a619cecf4ba595fd4e27a4bbc576e8f29a09dcd8d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-29T20:05:48Z",
       "updated_at": "2026-11-29T20:05:48Z",
       "browser_download_url": "https://github.com/pylint-dev/pylint/releases/download/v4.1.5/pylint-4.1.5-py3-none-any.whl"
