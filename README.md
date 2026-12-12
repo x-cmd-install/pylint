@@ -14,11 +14,11 @@ x install pylint
 
 ## Code insight
 
-Total: **126,455** lines of code across **3051** files in the top 5 languages.
+Total: **126,465** lines of code across **3052** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 103,758 | 8,387 | 26,559 | 2576 |
+| Python | 103,768 | 8,387 | 26,563 | 2577 |
 | ReStructuredText | 19,434 | 0 | 10,394 | 336 |
 | Json | 2,018 | 0 | 0 | 109 |
 | Toml | 570 | 430 | 54 | 29 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,752 · **Forks**: 1,515 · **Open issues**: 6,093 · **Contributors**: 675
+- **Stars**: 5,752 · **Forks**: 1,520 · **Open issues**: 6,094 · **Contributors**: 676
 
 ## Totals (cumulative)
 
-- **Releases**: 125 · **Merged PRs**: 4973 · **Open PRs**: 223 · **Closed issues**: 5262 · **Open issues**: 831 · **Commits**: 10620
+- **Releases**: 125 · **Merged PRs**: 4974 · **Open PRs**: 233 · **Closed issues**: 5263 · **Open issues**: 831 · **Commits**: 10621
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 5 | 64 | 74 | 12 | 7 | 152 |
-| last60d | 2026-10-12 | 5 | 113 | 141 | 22 | 21 | 234 |
-| 90d | 2026-09-12 | 11 | 261 | 173 | 54 | 26 | 504 |
-| last180d | 2026-06-14 | 14 | 416 | 196 | 95 | 33 | 713 |
-| 360d | 2025-12-16 | 15 | 605 | 205 | 166 | 47 | 991 |
-| last720d | 2024-12-21 | 28 | 994 | 215 | 324 | 98 | 1188 |
+| 30d | 2026-11-12 | 5 | 62 | 84 | 11 | 7 | 153 |
+| last60d | 2026-10-13 | 5 | 113 | 147 | 23 | 20 | 235 |
+| 90d | 2026-09-13 | 11 | 258 | 183 | 55 | 26 | 505 |
+| last180d | 2026-06-15 | 13 | 415 | 206 | 96 | 33 | 714 |
+| 360d | 2025-12-17 | 15 | 606 | 215 | 166 | 47 | 992 |
+| last720d | 2024-12-22 | 28 | 995 | 225 | 323 | 97 | 1187 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for pylint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:28:40Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:59:59Z._
