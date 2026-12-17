@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1834709,
       "digest": "sha256:6549f5534b6236aaa0848657a049b1a87cf95613f2bc7927aeb8301f744307d2",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-09T22:25:20Z",
       "updated_at": "2026-12-09T22:25:20Z",
       "browser_download_url": "https://github.com/pylint-dev/pylint/releases/download/v4.2.0/pylint-4.2.0.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1763119,
       "digest": "sha256:210345daea2753f68f97100e2c119fb2af8696d2ebe6a54221e99420d15bf6af",
-      "download_count": 23,
+      "download_count": 24,
       "created_at": "2026-12-09T22:25:20Z",
       "updated_at": "2026-12-09T22:25:20Z",
       "browser_download_url": "https://github.com/pylint-dev/pylint/releases/download/v4.2.0/v4.2.0.tar.gz"
