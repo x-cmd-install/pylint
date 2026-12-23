@@ -14,11 +14,11 @@ x install pylint
 
 ## Code insight
 
-Total: **127,866** lines of code across **3065** files in the top 5 languages.
+Total: **127,917** lines of code across **3066** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 104,986 | 8,479 | 26,837 | 2586 |
+| Python | 105,037 | 8,481 | 26,844 | 2587 |
 | ReStructuredText | 19,559 | 0 | 10,466 | 336 |
 | Json | 2,071 | 0 | 0 | 113 |
 | Toml | 575 | 430 | 54 | 29 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,757 · **Forks**: 1,561 · **Open issues**: 6,104 · **Contributors**: 685
+- **Stars**: 5,757 · **Forks**: 1,572 · **Open issues**: 6,105 · **Contributors**: 686
 
 ## Totals (cumulative)
 
-- **Releases**: 126 · **Merged PRs**: 5028 · **Open PRs**: 303 · **Closed issues**: 5274 · **Open issues**: 830 · **Commits**: 10679
+- **Releases**: 126 · **Merged PRs**: 5030 · **Open PRs**: 315 · **Closed issues**: 5274 · **Open issues**: 831 · **Commits**: 10681
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 5 | 93 | 132 | 16 | 10 | 177 |
-| last60d | 2026-10-23 | 6 | 141 | 192 | 22 | 19 | 259 |
-| 90d | 2026-09-23 | 12 | 293 | 248 | 56 | 30 | 533 |
-| last180d | 2026-06-25 | 14 | 465 | 279 | 101 | 35 | 803 |
-| 360d | 2025-12-27 | 16 | 658 | 287 | 168 | 51 | 1083 |
-| last720d | 2025-01-01 | 28 | 1042 | 297 | 323 | 100 | 1234 |
+| 30d | 2026-11-23 | 5 | 92 | 147 | 16 | 11 | 179 |
+| last60d | 2026-10-24 | 6 | 141 | 201 | 22 | 19 | 261 |
+| 90d | 2026-09-24 | 11 | 291 | 258 | 54 | 31 | 535 |
+| last180d | 2026-06-26 | 14 | 467 | 291 | 100 | 36 | 805 |
+| 360d | 2025-12-28 | 16 | 660 | 299 | 168 | 52 | 1085 |
+| last720d | 2025-01-02 | 28 | 1044 | 309 | 323 | 101 | 1236 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for pylint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:38:31Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:00:23Z._
