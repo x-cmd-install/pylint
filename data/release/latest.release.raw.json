@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1842875,
       "digest": "sha256:a3ef6a6e0d8028dcc89ca7226e4e52dafd3d1c9fd713142be9e8aeaa1e54bd0f",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-20T22:26:49Z",
       "updated_at": "2026-12-20T22:26:50Z",
       "browser_download_url": "https://github.com/pylint-dev/pylint/releases/download/v4.2.1/pylint-4.2.1.tar.gz"
