@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.2.1` (2026-12-20)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 5,757 · **Forks**: 1,572 · **Open issues**: 6,105 · **Contributors**: 686
+- **Stars**: 5,757 · **Forks**: 1,578 · **Open issues**: 6,106 · **Contributors**: 686
 
 ## Totals (cumulative)
 
-- **Releases**: 126 · **Merged PRs**: 5030 · **Open PRs**: 315 · **Closed issues**: 5274 · **Open issues**: 831 · **Commits**: 10681
+- **Releases**: 126 · **Merged PRs**: 5032 · **Open PRs**: 345 · **Closed issues**: 5274 · **Open issues**: 832 · **Commits**: 10682
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 5 | 92 | 147 | 16 | 11 | 179 |
-| last60d | 2026-10-24 | 6 | 141 | 201 | 22 | 19 | 261 |
-| 90d | 2026-09-24 | 11 | 291 | 258 | 54 | 31 | 535 |
-| last180d | 2026-06-26 | 14 | 467 | 291 | 100 | 36 | 805 |
-| 360d | 2025-12-28 | 16 | 660 | 299 | 168 | 52 | 1085 |
-| last720d | 2025-01-02 | 28 | 1044 | 309 | 323 | 101 | 1236 |
+| 30d | 2026-11-24 | 5 | 94 | 174 | 16 | 12 | 180 |
+| last60d | 2026-10-25 | 6 | 140 | 230 | 22 | 20 | 262 |
+| 90d | 2026-09-25 | 11 | 289 | 287 | 54 | 32 | 536 |
+| last180d | 2026-06-27 | 14 | 469 | 321 | 100 | 37 | 806 |
+| 360d | 2025-12-29 | 16 | 662 | 328 | 167 | 52 | 1086 |
+| last720d | 2025-01-03 | 28 | 1045 | 339 | 322 | 102 | 1237 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for pylint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:00:23Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:06:25Z._
