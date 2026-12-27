@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,757 · **Forks**: 1,590 · **Open issues**: 6,106 · **Contributors**: 687
+- **Stars**: 5,757 · **Forks**: 1,591 · **Open issues**: 6,106 · **Contributors**: 687
 
 ## Totals (cumulative)
 
-- **Releases**: 126 · **Merged PRs**: 5036 · **Open PRs**: 376 · **Closed issues**: 5275 · **Open issues**: 831 · **Commits**: 10685
+- **Releases**: 126 · **Merged PRs**: 5036 · **Open PRs**: 382 · **Closed issues**: 5275 · **Open issues**: 831 · **Commits**: 10685
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 5 | 96 | 203 | 16 | 11 | 183 |
-| last60d | 2026-10-27 | 6 | 139 | 261 | 22 | 20 | 265 |
-| 90d | 2026-09-27 | 11 | 285 | 316 | 50 | 31 | 539 |
-| last180d | 2026-06-29 | 14 | 470 | 352 | 101 | 36 | 809 |
-| 360d | 2025-12-31 | 16 | 665 | 359 | 168 | 51 | 1089 |
-| last720d | 2025-01-05 | 28 | 1048 | 370 | 323 | 101 | 1238 |
+| 30d | 2026-11-27 | 5 | 95 | 208 | 16 | 11 | 168 |
+| last60d | 2026-10-28 | 6 | 139 | 263 | 22 | 20 | 259 |
+| 90d | 2026-09-28 | 11 | 281 | 322 | 49 | 31 | 432 |
+| last180d | 2026-06-30 | 14 | 470 | 358 | 101 | 36 | 772 |
+| 360d | 2026-01-01 | 16 | 665 | 365 | 168 | 50 | 1087 |
+| last720d | 2025-01-06 | 28 | 1048 | 376 | 323 | 101 | 1238 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for pylint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:43Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:37:12Z._
