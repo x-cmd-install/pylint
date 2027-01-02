@@ -14,12 +14,12 @@ x install pylint
 
 ## Code insight
 
-Total: **128,923** lines of code across **3080** files in the top 5 languages.
+Total: **129,043** lines of code across **3086** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 105,987 | 8,744 | 27,097 | 2600 |
-| ReStructuredText | 19,585 | 0 | 10,469 | 337 |
+| Python | 106,104 | 8,751 | 27,147 | 2606 |
+| ReStructuredText | 19,588 | 0 | 10,470 | 337 |
 | Json | 2,071 | 0 | 0 | 113 |
 | Toml | 590 | 429 | 54 | 29 |
 | Svg | 263 | 2 | 2 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.2.1` (2026-12-20)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 5,764 · **Forks**: 1,664 · **Open issues**: 6,135 · **Contributors**: 699
+- **Stars**: 5,764 · **Forks**: 1,673 · **Open issues**: 6,137 · **Contributors**: 701
 
 ## Totals (cumulative)
 
-- **Releases**: 126 · **Merged PRs**: 5070 · **Open PRs**: 451 · **Closed issues**: 5280 · **Open issues**: 855 · **Commits**: 10712
+- **Releases**: 126 · **Merged PRs**: 5074 · **Open PRs**: 461 · **Closed issues**: 5283 · **Open issues**: 854 · **Commits**: 10716
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 4 | 114 | 274 | 12 | 38 | 198 |
-| last60d | 2026-11-02 | 6 | 165 | 328 | 21 | 43 | 289 |
-| 90d | 2026-10-03 | 7 | 269 | 392 | 43 | 57 | 462 |
-| last180d | 2026-07-05 | 14 | 482 | 426 | 93 | 64 | 802 |
-| 360d | 2026-01-06 | 16 | 694 | 434 | 168 | 77 | 1117 |
-| last720d | 2025-01-11 | 28 | 1076 | 445 | 323 | 127 | 1262 |
+| 30d | 2026-12-03 | 3 | 118 | 287 | 13 | 39 | 203 |
+| last60d | 2026-11-03 | 6 | 168 | 338 | 22 | 44 | 294 |
+| 90d | 2026-10-04 | 7 | 257 | 402 | 40 | 58 | 467 |
+| last180d | 2026-07-06 | 14 | 484 | 436 | 94 | 65 | 807 |
+| 360d | 2026-01-07 | 16 | 698 | 444 | 170 | 77 | 1122 |
+| last720d | 2025-01-12 | 28 | 1078 | 455 | 325 | 126 | 1264 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for pylint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:43:41Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:59:56Z._
