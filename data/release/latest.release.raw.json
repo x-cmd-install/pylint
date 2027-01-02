@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 604989,
       "digest": "sha256:fe86f1ba4647f6b43bd541f19029c2d3cf0ee96104eff96949dc46626c5da983",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-20T22:26:49Z",
       "updated_at": "2026-12-20T22:26:49Z",
       "browser_download_url": "https://github.com/pylint-dev/pylint/releases/download/v4.2.1/pylint-4.2.1-py3-none-any.whl"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10520,
       "digest": "sha256:68d4c35865f4e9b85996671623a15504eabba9f22c6e83e2d60bc6ef1d07fb3c",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-20T22:26:49Z",
       "updated_at": "2026-12-20T22:26:49Z",
       "browser_download_url": "https://github.com/pylint-dev/pylint/releases/download/v4.2.1/v4.2.1.zip.sigstore.json"
